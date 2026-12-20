@@ -41,5 +41,5 @@ Work happens on feature branches (for example `redesign-resume`) and reaches `ma
   - It shows experience beside a 52mm side column.
   - To check the fit, render the page in an iframe 726px wide, with `@media print {` swapped for `@media all {`. The content must stay under about 986px tall, which is Letter with 9mm margins.
 - **External dependencies, loaded from CDNs:** Font Awesome 6.4.2 (cdnjs) and Google Fonts. Nothing is installed locally, so the page needs network access to render correctly.
-- **Other docs.** `README.md` lists accomplishments, and `about-me.md` is a first-person profile in Joel's voice. Keep both, and `Joel_Gundan_Resume.pdf`, in sync with the CV when career facts change.
+- **Other docs.** `README.md` is a recruiter-friendly summary: links to the live site (https://jgundan.github.io/Joel-CV/) and the PDF, an at-a-glance table, achievements, full experience, skills, certifications, education and contact details. `about-me.md` is a first-person profile in Joel's voice. Keep both, and `Joel_Gundan_Resume.pdf`, in sync with the CV when career facts change.
 - **Content is the product.** Most edits are changes to resume text: experience, skills, certifications. Keep wording and dates consistent with the existing entries, and don't invent metrics such as skill percentages.
