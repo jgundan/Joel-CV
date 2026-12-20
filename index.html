@@ -74,21 +74,20 @@
             box-shadow: 0 1px 0 var(--line), 0 2px 18px rgba(0, 0, 0, 0.5);
             padding: 10px 0;
         }
-        .header .container { display: flex; align-items: center; justify-content: space-between; min-height: 44px; }
+        .header .container { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 64px; }
         .logo {
             font-family: var(--font-heading);
             font-size: 28px;
             font-weight: 700;
             color: var(--heading);
-            padding-right: 64px;
+            white-space: nowrap;
         }
         .logo:hover { color: var(--heading); }
-        .logo span { color: var(--accent); }
 
         .nav-toggle {
             position: fixed;
             top: 18px;
-            right: 20px;
+            left: 20px;
             z-index: 9999;
             width: 46px;
             height: 46px;
@@ -107,22 +106,22 @@
         .navmenu {
             position: fixed;
             top: 0;
-            right: -300px;
+            left: -300px;
             bottom: 0;
             width: 300px;
             max-width: 85vw;
             z-index: 9998;
             background: var(--nav-bg);
-            border-left: 1px solid var(--accent-30);
-            box-shadow: -20px 0 40px rgba(0, 0, 0, 0.5);
+            border-right: 1px solid var(--accent-30);
+            box-shadow: 20px 0 40px rgba(0, 0, 0, 0.5);
             padding: 90px 0 30px;
             display: flex;
             flex-direction: column;
             overflow-y: auto;
-            transition: right 0.35s ease;
+            transition: left 0.35s ease;
             visibility: hidden;
         }
-        body.nav-open .navmenu { right: 0; visibility: visible; }
+        body.nav-open .navmenu { left: 0; visibility: visible; }
         .navmenu ul { list-style: none; padding: 0; margin: 0; }
         .navmenu a.nav-link {
             display: flex;
@@ -711,7 +710,7 @@
     <!-- Header -->
     <header class="header" id="header">
         <div class="container">
-            <a class="logo" href="#hero">Joel<span>.</span></a>
+            <a class="logo" href="#hero">Joel Gundan</a>
         </div>
     </header>
 
@@ -888,7 +887,7 @@
                             <ul class="achievements">
                                 <li>Design, deploy and maintain hybrid Active Directory infrastructure — domain controllers, Group Policy, replication and Entra ID interfacing services — including ongoing security hardening of directory and server platforms.</li>
                                 <li>Administer Exchange Online and Microsoft 365 workloads through Microsoft Graph API and PowerShell, automating mailbox, licensing and provisioning operations.</li>
-                                <li>Develop infrastructure automation in PowerShell and Python and build GitLab CI/CD pipelines for infrastructure and scheduled-task workflows, improving deployment consistency and reducing manual effort.</li>
+                                <li>Develop infrastructure automation in PowerShell and Python and build GitLab CI/CD pipelines for infrastructure and scheduled-task workflows, reducing manual effort and improving deployment consistency.</li>
                                 <li>Implement automated monitoring and alerting for scheduled tasks and infrastructure services to detect and resolve failures proactively; use Ansible for configuration management and NetBox for asset tracking.</li>
                             </ul>
                         </article>
