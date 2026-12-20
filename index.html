@@ -16,26 +16,26 @@
             --font-body: "Roboto", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
             --font-heading: "Quicksand", sans-serif;
             --font-nav: "Open Sans", sans-serif;
-            /* Black and orange theme */
+            /* Navy and electric blue theme, taken from the profile photo */
             color-scheme: dark;
-            --bg: #0b0b0b;
-            --light-bg: #131313;
-            --text: #d4d4d4;
-            --text-soft: rgba(255, 255, 255, 0.62);
+            --bg: #050816;
+            --light-bg: #0a1024;
+            --text: #d3dcf5;
+            --text-soft: rgba(220, 228, 255, 0.64);
             --heading: #ffffff;
-            --accent: #ff7a1a;
-            --accent-dark: #ff9447;      /* hover: lighter on a dark background */
-            --accent-2: #ffb347;         /* second stop for orange gradients */
-            --accent-tint: rgba(255, 122, 26, 0.12);
-            --accent-30: rgba(255, 122, 26, 0.3);
-            --accent-18: rgba(255, 122, 26, 0.18);
-            --accent-08: rgba(255, 122, 26, 0.08);
-            --on-accent: #111111;        /* text on orange fills */
-            --surface: #1a1a1a;
-            --line: rgba(255, 255, 255, 0.08);
-            --nav-bg: #111111;
-            --nav-link: rgba(255, 255, 255, 0.66);
-            --header-scrolled: rgba(11, 11, 11, 0.92);
+            --accent: #4d7cff;
+            --accent-dark: #7a9dff;      /* hover: lighter on a dark background */
+            --accent-2: #5ee0ff;         /* cyan second stop for blue gradients */
+            --accent-tint: rgba(77, 124, 255, 0.14);
+            --accent-30: rgba(77, 124, 255, 0.3);
+            --accent-18: rgba(77, 124, 255, 0.18);
+            --accent-08: rgba(77, 124, 255, 0.08);
+            --on-accent: #050816;        /* text on blue fills (white fails contrast) */
+            --surface: #0f1733;
+            --line: rgba(160, 185, 255, 0.1);
+            --nav-bg: #080d20;
+            --nav-link: rgba(220, 228, 255, 0.68);
+            --header-scrolled: rgba(5, 8, 22, 0.92);
             --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
             --shadow-strong: 0 20px 45px rgba(0, 0, 0, 0.6);
         }
@@ -635,14 +635,14 @@
             .service, .contact-item, .navmenu, .nav-backdrop { transition: none; }
         }
 
-        /* ---------- Print / "Save as PDF": one A4 or Letter page ---------- */
+        /* ---------- Print (browser Print / Save as PDF): one A4 or Letter page ---------- */
         @page { size: A4; margin: 9mm; }
         @media print {
             /* Print on white paper: switch back to light tokens with a darker, legible orange */
             :root {
                 color-scheme: light;
                 --bg: #fff; --light-bg: #f6f6f6; --surface: #fff; --text: #222; --text-soft: #444;
-                --heading: #111; --accent: #c2410c; --accent-2: #c2410c; --accent-tint: rgba(194, 65, 12, 0.1);
+                --heading: #111; --accent: #1d4ed8; --accent-2: #1d4ed8; --accent-tint: rgba(29, 78, 216, 0.1);
                 --line: #e2e2e2; --on-accent: #fff;
             }
             body { font-size: 9pt; line-height: 1.3; color: #222; background: #fff; overflow: visible; }
@@ -760,7 +760,7 @@
                     <div class="hero-actions">
                         <a class="btn" href="#experience"><i class="fas fa-briefcase" aria-hidden="true"></i> View My Experience</a>
                         <a class="btn btn-outline" href="#contact"><i class="fas fa-paper-plane" aria-hidden="true"></i> Get In Touch</a>
-                        <button class="btn btn-outline" type="button" onclick="window.print()"><i class="fas fa-file-pdf" aria-hidden="true"></i> Save as PDF</button>
+                        <a class="btn btn-outline" href="Joel_Gundan_Resume.pdf" download="Joel_Gundan_Resume.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download Resume</a>
                     </div>
                 </div>
                 <div class="hero-visual">
